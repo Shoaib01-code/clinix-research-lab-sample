@@ -116,10 +116,34 @@ footer b{color:#fff}
 .top-socials a:hover svg{fill:#fff}
 .wa-float{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--green);color:#fff;font-weight:800;padding:14px 18px;border-radius:30px;box-shadow:0 8px 22px rgba(0,0,0,.28);font-size:14px}
 .empty{display:none;text-align:center;color:var(--muted);padding:26px;font-size:15px}
+
+.burger{display:none;background:#fff;border:1.5px solid var(--line);border-radius:10px;width:44px;height:44px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.burger span{display:block;width:20px;height:2.5px;background:var(--maroon);border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mobile-menu{display:none}
+@media(max-width:900px){
+  header{flex-wrap:nowrap;padding:10px 14px}
+  nav{display:none}
+  header .btn-call{display:none}
+  .burger{display:flex}
+  .logo h1{font-size:16px}
+  .logo p{font-size:10px}
+  .logo-badge{width:40px;height:40px;font-size:15px}
+  .mobile-menu{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(30,20,20,.12);padding:8px 14px 16px;flex-direction:column}
+  .mobile-menu.show{display:flex}
+  .mobile-menu a{padding:13px 6px;font-size:15.5px;font-weight:600;color:var(--ink);border-bottom:1px solid #f0ece6}
+  .mobile-menu a:last-of-type{border-bottom:none}
+  .mobile-menu .btn{margin-top:12px;text-align:center;color:#fff}
+  .topbar{justify-content:center;text-align:center}
+  .topbar .addr{display:none}
+}
+header{position:sticky}
 </style></head><body>
 
 <div class="topbar">
-  <span>📍 Bhatti Plaza, Panj Grain Mor, Main Bazar Chung, Multan Road, Lahore</span>
+  <span class="addr">📍 Bhatti Plaza, Panj Grain Mor, Main Bazar Chung, Multan Road, Lahore</span>
   <span>Your Health Line: <a href="tel:+923009727130">0300-9727130</a> · <a href="tel:+923359727130">0335-9727130</a></span><div class="top-socials"><a href="#" onclick="return false" title="Facebook — link will be added" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a><a href="#" onclick="return false" title="Instagram — link will be added" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a><a href="#" onclick="return false" title="YouTube — link will be added" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2s-.2-1.6-.9-2.3c-.9-.9-1.9-.9-2.4-1C16.6 3.6 12 3.6 12 3.6s-4.6 0-7.7.3c-.5.1-1.5.1-2.4 1-.7.7-.9 2.3-.9 2.3S.8 9.1.8 11v1.8c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2 .9 2.6 1 1.9.2 7.5.3 7.5.3s4.6 0 7.7-.3c.5-.1 1.5-.1 2.4-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8V11c0-1.9-.2-3.8-.2-3.8zM9.7 15V8.4l6.2 3.3L9.7 15z"/></svg></a><a href="#" onclick="return false" title="LinkedIn — link will be added" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.9 3.9 6 2.5 6S0 4.9 0 3.5 1.1 1 2.5 1s2.48 1.1 2.48 2.5zM.2 8.3h4.6V23H.2V8.3zm7.6 0h4.4v2h.1c.6-1.2 2.1-2.4 4.4-2.4 4.7 0 5.6 3.1 5.6 7.1V23h-4.6v-7.1c0-1.7 0-3.9-2.4-3.9s-2.7 1.8-2.7 3.7V23H7.8V8.3z"/></svg></a><a href="#" onclick="return false" title="X (Twitter) — link will be added" aria-label="X (Twitter)"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L1 2h6.5l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20z"/></svg></a><a href="#" onclick="return false" title="TikTok — link will be added" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.5-4.2V2h-3.4v13.7a2.9 2.9 0 1 1-2-2.7V9.4a6.3 6.3 0 1 0 5.4 6.3V8.1a8.1 8.1 0 0 0 4.6 1.4V6.1c-.4 0-.8.2-1.1.6z"/></svg></a></div>
 </div>
 
@@ -135,6 +159,18 @@ footer b{color:#fff}
     <a href="#about">About</a><a href="#depts">Departments</a><a href="#tests">Tests</a><a href="#ceo">CEO Message</a><a href="#team">Our Team</a><a href="#certs">Certifications</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn btn-call" href="tel:+923009727130">📞 Call Now</a>
+
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#depts">Departments</a>
+    <a href="#tests">Tests</a>
+    <a href="#ceo">CEO Message</a>
+    <a href="#team">Our Team</a>
+    <a href="#certs">Certifications</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn-call" href="tel:+923009727130">📞 Call Now — 0300-9727130</a>
+  </div>
 </header>
 
 <div class="hero">
@@ -332,4 +368,8 @@ document.getElementById('q').addEventListener('input',e=>{
   const q=e.target.value.trim().toLowerCase();
   render(TESTS.filter(t=>(t[0]+' '+t[1]+' '+t[2]).toLowerCase().includes(q)));
 });
+
+const burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>{burger.classList.toggle('open');mm.classList.toggle('show');});
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{burger.classList.remove('open');mm.classList.remove('show');}));
 </script></body></html>
